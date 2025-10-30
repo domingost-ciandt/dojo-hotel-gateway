@@ -1,0 +1,20 @@
+package br.com.ciandt.cvc.hotelgateway.application.service;
+
+import io.quarkus.test.junit.QuarkusTest;
+import jakarta.inject.Inject;
+import org.junit.jupiter.api.Test;
+
+@QuarkusTest
+class HotelServiceTest {
+
+    @Inject
+    HotelService hotelService;
+
+    @Test
+    void shouldCreateHotelWithBasicInfo() {
+        var hotel = hotelService.createHotel("Hotel Central", "São Paulo", "Brasil", 4);
+        assertThat(hotel).isNotNull();
+        assertThat(hotel.name).isEqualTo("Hotel Central");
+        assertThat(hotel.rating).isEqualTo(4);
+    }
+}

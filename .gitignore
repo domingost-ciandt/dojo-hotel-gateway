@@ -1,0 +1,40 @@
+#Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+.flattened-pom.xml
+.factorypath
+.mvn/
+
+# Logs
+logs
+*.log
+
+# patch
+*.orig
+*.rej
+
+# Local environment
+.env
+*.pem
+
+# Plugin directory
+/.quarkus/
+
+# TLS Certificates
+.certs/
+
+# Docker
+*.pid
+.env
+docker-compose.override.yml
+volumes/
+
+# Java
+*.class
+
+# Sonar
+.sonar/
+.idea/
